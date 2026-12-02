@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16132b"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Проверка адреса">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css">
+<title>Проверка адреса · Армавир</title></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><span class="mark" aria-hidden="true">⌖</span>Адресный реестр</a><button type="button" class="install" id="install"><span aria-hidden="true">＋</span> Установить</button></div></header>
+<main class="wrap">
+<section class="hero"><div class="district"><i></i> Армавир и окрестности</div><h1>Проверка<br>адреса<span>.</span></h1><p>Узнайте, какие технологии и условия подключения указаны для вашего дома в реестре.</p><div class="signal" aria-hidden="true"><div></div><div></div><div></div></div></section>
+<section class="panel" aria-labelledby="form-title"><div class="panel-head"><div><h2 id="form-title">Введите адрес</h2><p>Выберите населённый пункт, улицу и дом</p></div><button type="button" id="voice" class="voice" aria-label="Голосовой ввод" title="Голосовой ввод"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-3 0h6"/></svg></button></div>
+<p id="speech" class="notice" role="status" hidden></p>
+<div id="dictation" hidden><label for="phrase">Адрес для голосового ввода</label><input id="phrase" placeholder="Например, Новокубанск, Бамовская, 22"><button id="parse" type="button" class="secondary">Подставить адрес</button></div>
+<form id="search"><div class="fields">
+<div class="field"><label for="city">Населённый пункт</label><input id="city" autocomplete="off" placeholder="Выберите населённый пункт" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="city-list" required><div class="options" id="city-list" role="listbox" hidden></div></div>
+<div class="field"><label for="street">Улица</label><input id="street" autocomplete="off" placeholder="Начните вводить улицу" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="street-list" required><div class="options" id="street-list" role="listbox" hidden></div></div>
+<div class="field"><label for="house">Дом</label><input id="house" autocomplete="off" placeholder="Номер дома" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="house-list" required><div class="options" id="house-list" role="listbox" hidden></div></div>
+</div><button class="primary" id="submit" type="submit" disabled>Проверить адрес</button><button type="button" id="example" class="example">Заполнить пример адреса</button></form></section>
+<section id="result" aria-live="polite" tabindex="-1" hidden></section>
+<footer><span>Источник данных · Адресный реестр Армавира</span><span id="total"></span></footer>
+</main><dialog id="instructions"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form><h2>Приложение на экране</h2><p>На iPhone откройте эту страницу в Safari, нажмите <b>«Поделиться»</b>, затем <b>«На экран „Домой“»</b> и <b>«Добавить»</b>.</p><p>На компьютере и Android, если браузер поддерживает установку, используйте пункт <b>«Установить приложение»</b> в меню браузера.</p></dialog>
+<script type="module" src="./app.js"></script></body></html>
