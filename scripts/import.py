@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import defaultdict
 import json
 project = Path(__file__).resolve().parents[1]
-root = project / 'dist' / 'data'
+root = project / 'docs' / 'data'
 book=load_workbook(project / 'excel' / 'Адресный реестр Армавир.xlsx',read_only=True,data_only=True)
 cities=defaultdict(lambda:[defaultdict(list),defaultdict(list)])
 terms=[]

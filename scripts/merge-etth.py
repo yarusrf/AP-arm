@@ -5,7 +5,7 @@ import re
 from openpyxl import load_workbook
 
 project = Path(__file__).resolve().parents[1]
-root = project / 'dist' / 'data'
+root = project / 'docs' / 'data'
 index_path = root / 'index.json'
 index = json.loads(index_path.read_text())
 book = load_workbook(project / 'excel' / 'Дома ETTH.xlsx', read_only=True, data_only=True)
